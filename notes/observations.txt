@@ -1,0 +1,7 @@
+Mobile Traffic Audit Observations
+
+1. HTTP requests do not use encryption and are vulnerable to attacks.
+2. HTTPS requests use TLS encryption to secure data.
+3. Some websites automatically redirect HTTP to HTTPS.
+4. Example.com was used to demonstrate both HTTP and HTTPS traffic.
+5. Burp Suite successfully captured and displayed network traffic.
